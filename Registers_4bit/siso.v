@@ -1,3 +1,4 @@
+// Right shift SISO
 module siso(input s_in, clk,rst,enb,
 output reg s_out
 );
