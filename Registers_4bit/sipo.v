@@ -11,8 +11,8 @@ if(rst)begin
 temp<=4'b0000;
 end
 
-else if(!enb)begin
-temp<={temp[2:0],s_in};
+else if(!enb)begin                  //When enb is LOW--Shifting occurs
+temp<={temp[2:0],s_in};           //When enb is HIGH--Parallel output loaded
 end
 
 else if(enb) begin
